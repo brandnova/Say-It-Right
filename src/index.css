@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background font-sans text-gray-900;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer utilities {
+  .beat-active {
+    @apply scale-110 shadow-lg;
+    box-shadow: 0 0 20px rgba(15, 118, 110, 0.6);
+  }
+
+  .beat-inactive {
+    @apply scale-100 opacity-70;
+  }
+
+  .bg-pulse {
+    animation: bgPulse 0.6s ease-in-out;
+  }
+}
+
+@keyframes bgPulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
